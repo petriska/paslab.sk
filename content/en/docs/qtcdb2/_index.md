@@ -1,11 +1,15 @@
 ---
 title: QtCDB2
 translationKey: docs-qtcdb2
-summary: "TODO: documentation for the QtCDB2 application."
+summary: "Coincidence Doppler broadening of the positron annihilation line. SourceForge status: Beta."
 weight: 20
 group: programs
 ---
 
-QtCDB2 is an application for coincidence Doppler broadening spectroscopy (CDB).
+QtCDB2 is rewritten software for coincidence Doppler broadening of the positron annihilation line. Compared with the older QtCDB, it does not need an external trigger chain. It is based on the Qt and Qwt libraries. The binaries need an Adlink PCI-9820 or another Adlink DAQ based on wd-dask. Correct operation needs an HPGe preamplifier gain of 500 mV/MeV.
 
-{{< todo >}}This page is only a slot for the documentation. Add the purpose of the program, the hardware, and the processing steps.{{< /todo >}}
+SourceForge lists development status 4 – Beta and the GNU General Public License version 3.0 (GPLv3).
+
+Project: <https://sourceforge.net/projects/qtcdb2/>
+
+{{< todo >}}Add the processing steps and how QtCDB2 differs from cdbtools.{{< /todo >}}

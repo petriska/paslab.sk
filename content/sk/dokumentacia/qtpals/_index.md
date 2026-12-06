@@ -6,6 +6,8 @@ weight: 10
 group: programs
 ---
 
-QtPALS spracúva merania doby života pozitrónov z evaluačných dosiek DRS4 (V3, V4, V5).
+QtPALS spracúva merania doby života pozitrónov z evaluačných dosiek DRS4 (V3, V4, V5). Na SourceForge je zhrnutý ako softvér v Qt na meranie doby života pozitrónov: čas medzi dvoma impulzmi na doske DRS4 sa ukladá do histogramu a vyhodnocuje sa v programoch ako LT alebo PALSFit. Popis projektu uvádza zostavu s 2, 3 alebo 4 detektormi.
+
+Projekt: <https://sourceforge.net/projects/qtpals/>
 
 {{< todo >}}Doplňte, ktorú verziu programu táto dokumentácia popisuje.{{< /todo >}}

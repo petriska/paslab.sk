@@ -1,11 +1,13 @@
 ---
 title: cdbtools
 translationKey: docs-cdbtools
-summary: "TODO: documentation for the cdbtools utilities."
+summary: "Evaluation of coincidence Doppler broadening spectrum files from positron annihilation."
 weight: 30
 group: programs
 ---
 
-cdbtools is a set of tools for processing CDB data.
+cdbtools (CDBtools on SourceForge) evaluates coincidence Doppler broadening spectrum files from positron annihilation.
 
-{{< todo >}}Add the list of tools, their inputs, and a run example once there is something solid to write from.{{< /todo >}}
+Project: <https://sourceforge.net/projects/cdbtools/>
+
+{{< todo >}}Add the list of individual tools, their inputs, and a run example.{{< /todo >}}

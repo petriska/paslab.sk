@@ -65,7 +65,7 @@ Projects: QtPALS, QtCDB2, cdbtools. Documentation for each program, plus tutoria
 
 Things that are not filled in yet are marked **TODO** on the page. Do not invent biography, publications, repository URLs, or screenshots. Replace the placeholders.
 
-The QtPALS SourceForge link `https://sourceforge.net/projects/TODO-qtpals/` is a placeholder. The real branches to keep in the list are `master`, `mqtt`, `quadro`, and `trojdetektor`.
+SourceForge projects: QtPALS `https://sourceforge.net/projects/qtpals/`, QtCDB2 `https://sourceforge.net/projects/qtcdb2/`, cdbtools `https://sourceforge.net/projects/cdbtools/`. The QtPALS branches to keep in the list are `master`, `mqtt`, `quadro`, and `trojdetektor`. What each branch contains is still TODO.
 
 There is one unpublished Slovak post:
 
@@ -242,7 +242,7 @@ The name is a separate hostname, so it does not replace mail TXT records on `@`.
 
 ## Before the first public announcement
 
-- [ ] Replace the QtPALS SourceForge placeholder URL.
+- [x] Replace the QtPALS SourceForge placeholder URL.
 - [ ] Say what the four git branches are for.
 - [ ] Set `params.contactEmail` in `hugo.toml` (the collaboration page then shows a `mailto` link).
 - [ ] Replace the About TODOs, including publications, only with text you write yourself.

@@ -130,9 +130,16 @@ def main() -> int:
     qtpals = root / "projekty/qtpals/index.html"
     if qtpals.is_file():
         text = qtpals.read_text(encoding="utf-8")
-        for needle in ("/dokumentacia/qtpals/", "DRS4 V4", "trojdetektor", "TODO-qtpals"):
+        for needle in (
+            "/dokumentacia/qtpals/",
+            "DRS4 V4",
+            "trojdetektor",
+            "https://sourceforge.net/projects/qtpals/",
+        ):
             if needle not in text:
                 errors.append(f"QtPALS page missing {needle}")
+        if "TODO-qtpals" in text:
+            errors.append("QtPALS page still has the SourceForge placeholder")
 
     for html in root.rglob("*.html"):
         text = html.read_text(encoding="utf-8", errors="replace")

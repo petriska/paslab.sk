@@ -7,15 +7,21 @@ weight: 40
 
 Zdrojový kód QtPALS je vo verejnom git repozitári na SourceForge.
 
-Zástupná adresa:
+Projekt: <https://sourceforge.net/projects/qtpals/>
 
-<https://sourceforge.net/projects/TODO-qtpals/>
+Prehliadač kódu: <https://sourceforge.net/p/qtpals/code/>
 
-Vetvy v repozitári:
+```
+git clone https://git.code.sf.net/p/qtpals/code qtpals
+```
+
+Stránka kódu ukazuje vetvu `master` a značku `v2026.12.1`. README v tom strome uvádza licenciu GNU GPL, len verzia 3 (GPL-3.0-only).
+
+Vetvy vedené na tejto stránke:
 
 - `master`
 - `mqtt`
 - `quadro`
 - `trojdetektor`
 
-{{< todo >}}Vymeňte zástupnú URL za skutočnú adresu projektu. Ku každej vetve dopíšte jednu vetu, čo v nej je. Názvy vetiev tu zámerne nie sú vyložené ako popis funkcií.{{< /todo >}}
+{{< todo >}}Ku každej vetve dopíšte jednu vetu, čo v nej je. Názvy vetiev tu zámerne nie sú vyložené ako popis funkcií.{{< /todo >}}
