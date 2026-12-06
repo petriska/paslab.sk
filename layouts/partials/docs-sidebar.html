@@ -1,0 +1,37 @@
+<nav class="docs-nav" aria-label="{{ i18n "docs" }}">
+  {{- $root := .FirstSection -}}
+  <p class="docs-nav__label">{{ i18n "sections" }}</p>
+  {{- range slice "programs" "tutorials" "videos" }}
+    {{- $group := . -}}
+    {{- $label := i18n (printf "group_%s" $group) -}}
+    {{- $items := where $root.Sections "Params.group" $group -}}
+    {{- with $items }}
+      {{- $only := eq (len .) 1 -}}
+      {{- $titled := eq (index . 0).Title $label -}}
+      {{- if not (and $only $titled) }}
+        <p class="docs-nav__label">{{ $label }}</p>
+      {{- end }}
+      <ul>
+        {{- range .ByWeight }}
+          <li><a href="{{ .RelPermalink }}"{{ if eq $.CurrentSection.RelPermalink .RelPermalink }} aria-current="true"{{ end }}>{{ .Title }}</a></li>
+        {{- end }}
+      </ul>
+    {{- end }}
+  {{- end }}
+  {{- $sec := .CurrentSection -}}
+  {{- if and $sec $sec.Parent (not $sec.Parent.IsHome) }}
+    <p class="docs-nav__label">{{ i18n "in_section" }}</p>
+    <ul>
+      <li><a href="{{ $sec.RelPermalink }}"{{ if eq $.RelPermalink $sec.RelPermalink }} aria-current="page"{{ end }}>{{ i18n "overview" }}</a></li>
+      {{- range $sec.RegularPages.ByWeight }}
+        <li><a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  {{- end }}
+  {{- if and .IsPage .Fragments.Headings }}
+    <div class="toc">
+      <p class="docs-nav__label">{{ i18n "on_this_page" }}</p>
+      {{ .TableOfContents }}
+    </div>
+  {{- end }}
+</nav>

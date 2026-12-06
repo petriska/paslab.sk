@@ -1,0 +1,146 @@
+[skip]
+other = "Preskočiť na obsah"
+
+[primary_nav]
+other = "Hlavné menu"
+
+[language]
+other = "Jazyk"
+
+[menu]
+other = "Menu"
+
+[featured]
+other = "Vybrané projekty"
+
+[latest]
+other = "Najnovšie články"
+
+[all_projects]
+other = "Všetky projekty"
+
+[all_posts]
+other = "Všetky články"
+
+[empty_posts]
+other = "Zatiaľ nie je zverejnený žiadny článok."
+
+[read]
+other = "Čítať"
+
+[source]
+other = "Zdrojový kód"
+
+[download]
+other = "Stiahnuť"
+
+[hardware]
+other = "Podporovaný hardvér"
+
+[branches]
+other = "Vetvy repozitára"
+
+[capabilities]
+other = "Čo program rieši"
+
+[docs]
+other = "Dokumentácia"
+
+[draft_banner]
+other = "Koncept. Text nie je určený na zverejnenie. Martin, upravte ho a až potom odstráňte z hlavičky draft: true."
+
+[theme_to_dark]
+other = "Tmavý režim"
+
+[theme_to_light]
+other = "Svetlý režim"
+
+[rss]
+other = "RSS"
+
+[tags]
+other = "Značky"
+
+[updated]
+other = "Aktualizované"
+
+[play]
+other = "Prehrať"
+
+[video]
+other = "Video"
+
+[video_placeholder]
+other = "Doplňte identifikátor videa na YouTube do shortcodu youtube. Dovtedy sa nič z YouTube nenačítava."
+
+[contact]
+other = "Kontakt"
+
+[email_missing]
+other = "TODO: doplňte e-mail do hugo.toml, pole params.contactEmail. Kým je prázdne, odkaz mailto sa nezobrazí."
+
+[no_form]
+other = "Kontaktný formulár tu nie je. Stačí e-mail."
+
+[footer_note]
+other = "Osobné stránky Martina Petrisku. Pozitrónová anihilačná spektroskopia."
+
+[status_todo]
+other = "TODO"
+
+[hero_caption]
+other = "Ilustračný náčrt spektra doby života. Nie sú to namerané dáta."
+
+[figure_alt]
+other = "Zástupné okno programu s prázdnymi panelmi. Nie je to snímka obrazovky."
+
+[figure_caption]
+other = "Miesto na snímku obrazovky. Súbor v šablóne je len prázdny rám."
+
+[group_programs]
+other = "Programy"
+
+[group_tutorials]
+other = "Tutoriály"
+
+[group_videos]
+other = "Videá"
+
+[in_section]
+other = "V tejto časti"
+
+[overview]
+other = "Prehľad"
+
+[on_this_page]
+other = "Na tejto stránke"
+
+[sections]
+other = "Časti dokumentácie"
+
+[date_format]
+other = "2. 1. 2006"
+
+[newer]
+other = "Novšie"
+
+[older]
+other = "Staršie"
+
+[source_placeholder]
+other = "TODO: toto je zástupná adresa, nie overený odkaz na repozitár."
+
+[source_missing]
+other = "TODO: odkaz na zdrojový kód zatiaľ chýba."
+
+[download_missing]
+other = "TODO: odkaz na zostavenie alebo archív zatiaľ chýba."
+
+[not_found]
+other = "Stránka sa nenašla."
+
+[projects_link]
+other = "Projekty"
+
+[docs_link]
+other = "Dokumentácia"

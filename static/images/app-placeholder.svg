@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#ece6d8"/>
+  <rect x="18" y="18" width="924" height="504" rx="10" fill="#fbf8f1" stroke="#1b1914"/>
+  <rect x="18" y="18" width="924" height="40" rx="10" fill="#1b1914"/>
+  <rect x="18" y="46" width="924" height="12" fill="#1b1914"/>
+  <circle cx="42" cy="38" r="5" fill="#9a4b24"/>
+  <circle cx="60" cy="38" r="5" fill="#c4b8a4"/>
+  <circle cx="78" cy="38" r="5" fill="#0f6e68"/>
+  <text x="100" y="43" fill="#f4f0e6" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14">TODO · screenshot</text>
+  <rect x="40" y="78" width="230" height="422" fill="#f4f0e6" stroke="#ddd4c4"/>
+  <rect x="286" y="78" width="634" height="268" fill="#f7f4ec" stroke="#ddd4c4"/>
+  <rect x="286" y="362" width="634" height="138" fill="#f4f0e6" stroke="#ddd4c4"/>
+  <text x="56" y="110" fill="#5e584e" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13">channels</text>
+  <text x="306" y="110" fill="#5e584e" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13">spectrum</text>
+  <text x="306" y="394" fill="#5e584e" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13">CFD · calibration</text>
+  <text x="430" y="230" fill="#9a4b24" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="18">TODO</text>
+</svg>

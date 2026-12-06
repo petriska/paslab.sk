@@ -1,0 +1,45 @@
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="{{ site.Home.RelPermalink }}">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__text">PASLAB</span>
+    </a>
+    <div class="header-tools">
+      <nav class="langs" aria-label="{{ i18n "language" }}">
+        {{- $page := . -}}
+        {{- range site.Home.AllTranslations }}
+          {{- $langHome := . -}}
+          {{- $href := $langHome.RelPermalink -}}
+          {{- if eq $page.Lang $langHome.Lang -}}
+            {{- $href = $page.RelPermalink -}}
+          {{- else -}}
+            {{- range $page.Translations -}}
+              {{- if eq .Lang $langHome.Lang }}{{ $href = .RelPermalink }}{{ end -}}
+            {{- end -}}
+          {{- end }}
+          <a href="{{ $href }}" hreflang="{{ $langHome.Lang }}" lang="{{ $langHome.Lang }}"{{ if eq $page.Lang $langHome.Lang }} aria-current="true"{{ end }}><span class="lang-long">{{ $langHome.Language.Label }}</span><span class="lang-short">{{ $langHome.Lang }}</span></a>
+        {{- end }}
+      </nav>
+      <button type="button" class="theme-toggle" data-label-dark="{{ i18n "theme_to_dark" }}" data-label-light="{{ i18n "theme_to_light" }}" aria-pressed="false">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+        <span class="theme-toggle__text">{{ i18n "theme_to_dark" }}</span>
+      </button>
+    </div>
+    <input class="nav-toggle" id="nav-toggle" type="checkbox">
+    <label class="nav-burger" for="nav-toggle">
+      <span class="nav-burger__bars" aria-hidden="true"></span>
+      <span class="visually-hidden">{{ i18n "menu" }}</span>
+    </label>
+    <nav class="nav" aria-label="{{ i18n "primary_nav" }}">
+      {{- range site.Menus.main }}
+        {{- $current := false -}}
+        {{- if eq .Identifier "home" -}}
+          {{- $current = $.IsHome -}}
+        {{- else -}}
+          {{- $current = or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) -}}
+        {{- end }}
+        <a href="{{ .URL }}"{{ if $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+    </nav>
+  </div>
+</header>

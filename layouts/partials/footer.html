@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <p>{{ i18n "footer_note" }}</p>
+    <p>
+      {{- with site.GetPage "/blog" -}}
+        {{- with .OutputFormats.Get "rss" -}}
+          <a href="{{ .RelPermalink }}">{{ i18n "rss" }}</a>
+        {{- end -}}
+      {{- end }}
+    </p>
+  </div>
+</footer>

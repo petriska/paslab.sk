@@ -1,0 +1,93 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head">
+    <p class="card__meta">
+      {{- with .Params.area }}<span>{{ . }}</span>{{ end }}
+      {{- if eq .Params.status "todo" }}<span class="pill">{{ i18n "status_todo" }}</span>{{ end }}
+    </p>
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.summary }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  <div class="prose">{{ .Content }}</div>
+
+  <dl class="specs">
+    {{- with .Params.hardware }}
+      <div class="spec">
+        <dt>{{ i18n "hardware" }}</dt>
+        <dd><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></dd>
+      </div>
+    {{- end }}
+    {{- with .Params.capabilities }}
+      <div class="spec">
+        <dt>{{ i18n "capabilities" }}</dt>
+        <dd><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></dd>
+      </div>
+    {{- end }}
+    {{- with .Params.branches }}
+      <div class="spec">
+        <dt>{{ i18n "branches" }}</dt>
+        <dd>
+          <ul>
+            {{- range . }}<li><code>{{ . }}</code></li>{{ end }}
+          </ul>
+        </dd>
+      </div>
+    {{- end }}
+    <div class="spec">
+      <dt>{{ i18n "source" }}</dt>
+      <dd>
+        {{- with .Params.sourceURL }}
+          <p><a href="{{ . }}" rel="noopener noreferrer">{{ $.Params.sourceLabel | default (i18n "source") }}</a></p>
+          {{- if and (strings.Contains . "TODO") (not $.Params.sourceNote) }}<p>{{ i18n "source_placeholder" }}</p>{{ end }}
+        {{- else }}
+          <p>{{ i18n "source_missing" }}</p>
+        {{- end }}
+        {{- with $.Params.sourceNote }}<p>{{ . }}</p>{{ end }}
+      </dd>
+    </div>
+    <div class="spec">
+      <dt>{{ i18n "download" }}</dt>
+      <dd>
+        {{- with .Params.downloadURL }}
+          <p><a href="{{ . }}" rel="noopener noreferrer">{{ i18n "download" }}</a></p>
+        {{- else }}
+          <p>{{ i18n "download_missing" }}</p>
+        {{- end }}
+      </dd>
+    </div>
+  </dl>
+
+  {{- $images := .Resources.ByType "image" -}}
+  <div class="gallery">
+    {{- if $images }}
+      {{- range $images }}
+        <figure>
+          <img src="{{ .RelPermalink }}" alt="{{ .Title }}">
+        </figure>
+      {{- end }}
+    {{- else }}
+      <figure>
+        <img src="{{ "images/app-placeholder.svg" | relURL }}" width="960" height="540" alt="{{ i18n "figure_alt" }}">
+        <figcaption>{{ i18n "figure_caption" }}</figcaption>
+      </figure>
+    {{- end }}
+  </div>
+
+  {{- with .Params.docsPath }}
+    {{- with site.GetPage . }}
+      <section class="section-block">
+        <div class="section-head">
+          <h2>{{ i18n "docs" }}</h2>
+          <a href="{{ .RelPermalink }}">{{ i18n "overview" }}</a>
+        </div>
+        <ul class="doc-index">
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}</li>
+          {{- range .RegularPages.ByWeight }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}</li>
+          {{- end }}
+        </ul>
+      </section>
+    {{- end }}
+  {{- end }}
+</div>
+{{ end }}

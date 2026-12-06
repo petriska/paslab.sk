@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div class="narrow">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{- with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+    {{- with .OutputFormats.Get "rss" }}
+      <p><a href="{{ .RelPermalink }}">{{ i18n "rss" }}</a></p>
+    {{- end }}
+  </header>
+  {{- $paginator := .Paginate (.Pages.ByDate.Reverse) -}}
+  {{- if $paginator.Pages }}
+    <div class="post-list">
+      {{- range $paginator.Pages }}
+        <article class="post-item">
+          <p class="meta">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (i18n "date_format") }}</time>
+            {{- if .Draft }}<span class="pill">{{ i18n "status_todo" }}</span>{{ end }}
+          </p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          {{- with .Params.summary }}<p>{{ . }}</p>{{ end }}
+        </article>
+      {{- end }}
+    </div>
+    {{- if gt $paginator.TotalPages 1 }}
+      <nav class="pager" aria-label="{{ i18n "latest" }}">
+        <span>{{ with $paginator.Prev }}<a href="{{ .URL }}">{{ i18n "newer" }}</a>{{ end }}</span>
+        <span>{{ with $paginator.Next }}<a href="{{ .URL }}">{{ i18n "older" }}</a>{{ end }}</span>
+      </nav>
+    {{- end }}
+  {{- else }}
+    <p class="empty">{{ i18n "empty_posts" }}</p>
+  {{- end }}
+</div>
+{{ end }}

@@ -1,0 +1,14 @@
+{{- $id := .Get "id" | default "" -}}
+{{- $title := .Get "title" | default (i18n "video") -}}
+{{- if or (eq $id "") (strings.Contains $id "TODO") -}}
+<div class="yt-placeholder">
+  <p class="todo__label">TODO</p>
+  <p class="yt-placeholder__title">{{ $title }}</p>
+  <p>{{ i18n "video_placeholder" }}</p>
+</div>
+{{- else -}}
+<div class="yt-lite" data-id="{{ $id }}" data-title="{{ $title }}">
+  <a class="yt-lite__link" href="https://www.youtube-nocookie.com/watch?v={{ $id }}">{{ $title }}</a>
+  <button type="button" class="yt-lite__play">{{ i18n "play" }}</button>
+</div>
+{{- end -}}

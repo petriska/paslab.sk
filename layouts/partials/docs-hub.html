@@ -1,0 +1,22 @@
+<div class="doc-grid">
+  {{- range slice "programs" "tutorials" "videos" }}
+    {{- $group := . -}}
+    {{- $items := where $.Sections "Params.group" $group -}}
+    {{- with $items }}
+      {{- $label := i18n (printf "group_%s" $group) -}}
+      <section>
+        {{- if not (and (eq (len .) 1) (eq (index . 0).Title $label)) }}
+          <h2>{{ $label }}</h2>
+        {{- end }}
+        <div class="doc-cards">
+          {{- range .ByWeight }}
+            <article class="doc-card">
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              {{- with .Params.summary }}<p>{{ . }}</p>{{ end -}}
+            </article>
+          {{- end }}
+        </div>
+      </section>
+    {{- end }}
+  {{- end }}
+</div>

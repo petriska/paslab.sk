@@ -1,0 +1,128 @@
+baseURL = "https://paslab.sk/"
+title = "PASLAB"
+defaultContentLanguage = "sk"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+summaryLength = 40
+
+[pagination]
+pagerSize = 10
+
+[taxonomies]
+tag = "tags"
+
+[outputs]
+home = ["HTML"]
+section = ["HTML"]
+page = ["HTML"]
+taxonomy = ["HTML"]
+term = ["HTML"]
+
+[markup.goldmark.renderer]
+unsafe = false
+
+[markup.highlight]
+noClasses = true
+
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 3
+
+[params]
+author = "Martin Petriska"
+# TODO: set Martin's address. An empty value hides the mailto link.
+contactEmail = ""
+
+[languages.sk]
+label = "Slovenčina"
+locale = "sk"
+contentDir = "content/sk"
+weight = 1
+title = "PASLAB"
+
+[languages.sk.params]
+description = "Programy, dokumentácia a poznámky Martina Petrisku k pozitrónovej anihilačnej spektroskopii (PALS, CDB)."
+locale = "sk_SK"
+
+[[languages.sk.menus.main]]
+name = "Domov"
+pageRef = "/"
+weight = 10
+identifier = "home"
+
+[[languages.sk.menus.main]]
+name = "Projekty"
+pageRef = "/projekty"
+weight = 20
+identifier = "projects"
+
+[[languages.sk.menus.main]]
+name = "Dokumentácia"
+pageRef = "/dokumentacia"
+weight = 30
+identifier = "docs"
+
+[[languages.sk.menus.main]]
+name = "Blog"
+pageRef = "/blog"
+weight = 40
+identifier = "blog"
+
+[[languages.sk.menus.main]]
+name = "O mne"
+pageRef = "/o-mne"
+weight = 50
+identifier = "about"
+
+[[languages.sk.menus.main]]
+name = "Spolupráca"
+pageRef = "/spolupraca"
+weight = 60
+identifier = "collaboration"
+
+[languages.en]
+label = "English"
+locale = "en"
+contentDir = "content/en"
+weight = 2
+title = "PASLAB"
+
+[languages.en.params]
+description = "Programs, documentation, and notes by Martin Petriska on positron annihilation spectroscopy (PALS, CDB)."
+locale = "en_US"
+
+[[languages.en.menus.main]]
+name = "Home"
+pageRef = "/"
+weight = 10
+identifier = "home"
+
+[[languages.en.menus.main]]
+name = "Projects"
+pageRef = "/projects"
+weight = 20
+identifier = "projects"
+
+[[languages.en.menus.main]]
+name = "Docs"
+pageRef = "/docs"
+weight = 30
+identifier = "docs"
+
+[[languages.en.menus.main]]
+name = "Blog"
+pageRef = "/blog"
+weight = 40
+identifier = "blog"
+
+[[languages.en.menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 50
+identifier = "about"
+
+[[languages.en.menus.main]]
+name = "Collaboration"
+pageRef = "/collaboration"
+weight = 60
+identifier = "collaboration"

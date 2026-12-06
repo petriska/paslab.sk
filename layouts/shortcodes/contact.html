@@ -1,0 +1,12 @@
+<section class="contact" id="kontakt">
+  <h2>{{ i18n "contact" }}</h2>
+  {{- with site.Params.contactEmail }}
+    <p><a class="contact__mail" href="mailto:{{ . }}">{{ . }}</a></p>
+  {{- else }}
+    <aside class="todo" role="note">
+      <p class="todo__label">TODO</p>
+      <p>{{ i18n "email_missing" }}</p>
+    </aside>
+  {{- end }}
+  <p class="muted">{{ i18n "no_form" }}</p>
+</section>

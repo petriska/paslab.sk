@@ -1,0 +1,13 @@
+<article class="card">
+  <p class="card__meta">
+    {{- with .Params.area }}<span>{{ . }}</span>{{ end -}}
+    {{- if eq .Params.status "todo" }}<span class="pill">{{ i18n "status_todo" }}</span>{{ end -}}
+  </p>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  {{- with .Params.summary }}<p>{{ . }}</p>{{ end -}}
+  {{- with .Params.hardware }}
+    <ul class="chips">
+      {{- range . }}<li>{{ . }}</li>{{ end -}}
+    </ul>
+  {{- end }}
+</article>

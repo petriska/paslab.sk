@@ -1,0 +1,6 @@
+/public/
+/public-drafts/
+/resources/
+.hugo_build.lock
+.DS_Store
+*.tmp

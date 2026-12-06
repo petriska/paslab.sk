@@ -1,0 +1,50 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{{- $desc := site.Params.description -}}
+{{- with .Params.summary }}{{ $desc = . }}{{ end -}}
+{{- if .IsHome }}{{ $desc = site.Params.description }}{{ end -}}
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ site.Params.author }}">
+{{- if .Draft }}<meta name="robots" content="noindex">{{ end -}}
+<link rel="canonical" href="{{ .Permalink }}">
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
+{{- end }}
+{{- $xd := . -}}
+{{- range .AllTranslations }}{{ if eq .Lang "sk" }}{{ $xd = . }}{{ end }}{{ end -}}
+<link rel="alternate" hreflang="x-default" href="{{ $xd.Permalink }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:type" content="{{ if eq .Section "blog" }}article{{ else }}website{{ end }}">
+<meta property="og:locale" content="{{ site.Params.locale }}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ "fonts/fonts.css" | relURL }}">
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+{{- with .OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" title="{{ $.Title }}" href="{{ .Permalink }}">
+{{- end }}
+{{- if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PASLAB",
+  "url": {{ site.Home.Permalink | jsonify }},
+  "inLanguage": {{ site.Language.Lang | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": {{ site.Params.author | jsonify }}
+  }
+}
+</script>
+{{- end }}
+<script>
+try {
+  var t = localStorage.getItem("theme");
+  if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+</script>

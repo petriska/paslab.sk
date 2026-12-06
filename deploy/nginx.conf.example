@@ -1,0 +1,51 @@
+# Example for hosting the built `public/` directory on your own server.
+# Canonical host: https://paslab.sk/
+# www.paslab.sk redirects to the apex.
+#
+# Do not add hassio.paslab.sk to this server. That name already points
+# somewhere else and must keep its existing DNS record.
+# Do not use this file as a mail server. Leave MX records alone.
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name paslab.sk www.paslab.sk;
+    return 301 https://paslab.sk$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    http2 on;
+    server_name www.paslab.sk;
+
+    # ssl_certificate     /etc/letsencrypt/live/paslab.sk/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/paslab.sk/privkey.pem;
+
+    return 301 https://paslab.sk$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    http2 on;
+    server_name paslab.sk;
+
+    # ssl_certificate     /etc/letsencrypt/live/paslab.sk/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/paslab.sk/privkey.pem;
+
+    root /var/www/paslab;
+    index index.html;
+
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+
+    location / {
+        try_files $uri $uri/ $uri/index.html =404;
+    }
+
+    error_page 404 /404.html;
+    location = /404.html {
+        internal;
+    }
+}

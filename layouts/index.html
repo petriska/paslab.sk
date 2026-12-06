@@ -1,0 +1,58 @@
+{{ define "main" }}
+<div class="wrap">
+  <section class="hero">
+    <div>
+      {{- with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      <div class="lead prose">{{ .Content }}</div>
+      {{- $projectsURL := "" -}}
+      {{- $docsURL := "" -}}
+      {{- range site.Menus.main }}
+        {{- if eq .Identifier "projects" }}{{ $projectsURL = .URL }}{{ end -}}
+        {{- if eq .Identifier "docs" }}{{ $docsURL = .URL }}{{ end -}}
+      {{- end }}
+      <p class="hero-actions">
+        {{- with $projectsURL }}<a class="button" href="{{ . }}">{{ i18n "projects_link" }}</a>{{ end }}
+        {{- with $docsURL }}<a class="button button--ghost" href="{{ . }}">{{ i18n "docs_link" }}</a>{{ end }}
+      </p>
+    </div>
+    <figure class="hero-figure">
+      <img src="{{ "images/lifetime-sketch.svg" | relURL }}" width="520" height="300" alt="">
+      <figcaption>{{ i18n "hero_caption" }}</figcaption>
+    </figure>
+  </section>
+
+  <section class="section-block" aria-labelledby="featured-heading">
+    <div class="section-head">
+      <h2 id="featured-heading">{{ i18n "featured" }}</h2>
+      {{- with $projectsURL }}<a href="{{ . }}">{{ i18n "all_projects" }}</a>{{ end }}
+    </div>
+    <div class="cards cards--home">
+      {{- range where (where site.RegularPages "Type" "project") "Params.featured" true }}
+        {{- partial "project-card.html" . -}}
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="latest-heading">
+    <div class="section-head">
+      <h2 id="latest-heading">{{ i18n "latest" }}</h2>
+      {{- with site.GetPage "/blog" }}<a href="{{ .RelPermalink }}">{{ i18n "all_posts" }}</a>{{ end }}
+    </div>
+    {{- $blog := site.GetPage "/blog" -}}
+    {{- if and $blog $blog.RegularPages }}
+      <div class="post-list">
+        {{- range first 3 $blog.RegularPages.ByDate.Reverse }}
+          <article class="post-item">
+            <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (i18n "date_format") }}</time></p>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            {{- with .Params.summary }}<p>{{ . }}</p>{{ end }}
+          </article>
+        {{- end }}
+      </div>
+    {{- else }}
+      <p class="empty">{{ i18n "empty_posts" }}</p>
+    {{- end }}
+  </section>
+</div>
+{{ end }}

@@ -1,0 +1,146 @@
+[skip]
+other = "Skip to content"
+
+[primary_nav]
+other = "Main"
+
+[language]
+other = "Language"
+
+[menu]
+other = "Menu"
+
+[featured]
+other = "Featured projects"
+
+[latest]
+other = "Latest posts"
+
+[all_projects]
+other = "All projects"
+
+[all_posts]
+other = "All posts"
+
+[empty_posts]
+other = "No posts have been published yet."
+
+[read]
+other = "Read"
+
+[source]
+other = "Source code"
+
+[download]
+other = "Download"
+
+[hardware]
+other = "Supported hardware"
+
+[branches]
+other = "Repository branches"
+
+[capabilities]
+other = "What the program covers"
+
+[docs]
+other = "Documentation"
+
+[draft_banner]
+other = "Draft. This text is not ready to publish. Edit it, then remove draft: true from the front matter."
+
+[theme_to_dark]
+other = "Dark mode"
+
+[theme_to_light]
+other = "Light mode"
+
+[rss]
+other = "RSS"
+
+[tags]
+other = "Tags"
+
+[updated]
+other = "Updated"
+
+[play]
+other = "Play"
+
+[video]
+other = "Video"
+
+[video_placeholder]
+other = "Add a YouTube id to the youtube shortcode. Until then, nothing is loaded from YouTube."
+
+[contact]
+other = "Contact"
+
+[email_missing]
+other = "TODO: set an email in hugo.toml under params.contactEmail. While it is empty, the mailto link stays hidden."
+
+[no_form]
+other = "There is no contact form. Email is enough."
+
+[footer_note]
+other = "Personal site of Martin Petriska. Positron annihilation spectroscopy."
+
+[status_todo]
+other = "TODO"
+
+[hero_caption]
+other = "Schematic sketch of a lifetime spectrum. Not measured data."
+
+[figure_alt]
+other = "Placeholder application window with empty panels. Not a screenshot."
+
+[figure_caption]
+other = "Room for a screenshot. The image in the theme is only an empty frame."
+
+[group_programs]
+other = "Programs"
+
+[group_tutorials]
+other = "Tutorials"
+
+[group_videos]
+other = "Videos"
+
+[in_section]
+other = "In this section"
+
+[overview]
+other = "Overview"
+
+[on_this_page]
+other = "On this page"
+
+[sections]
+other = "Documentation sections"
+
+[date_format]
+other = "2 January 2006"
+
+[newer]
+other = "Newer"
+
+[older]
+other = "Older"
+
+[source_placeholder]
+other = "TODO: this is a placeholder address, not a verified repository link."
+
+[source_missing]
+other = "TODO: a source-code link is not set yet."
+
+[download_missing]
+other = "TODO: a build or archive link is not set yet."
+
+[not_found]
+other = "Page not found."
+
+[projects_link]
+other = "Projects"
+
+[docs_link]
+other = "Docs"
