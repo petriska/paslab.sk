@@ -647,6 +647,12 @@ main {
   font-size: 0.85rem;
 }
 
+.gallery a {
+  display: block;
+  line-height: 0;
+  text-decoration: none;
+}
+
 .docs {
   display: grid;
   grid-template-columns: 16rem minmax(0, 1fr);

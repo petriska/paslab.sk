@@ -21,6 +21,9 @@ branches:
 sourceLabel: SourceForge
 sourceURL: "https://sourceforge.net/projects/qtpals/"
 downloadURL: "https://sourceforge.net/projects/qtpals/files/"
+screenshot: "/images/qtpals/qtpals-main.png"
+screenshotAlt: "QtPALS main window: positron lifetime spectrum (T3 histogram, log scale) from DRS4 during a running measurement."
+screenshotCaption: "QtPALS main window: positron lifetime spectrum (T3 histogram, log scale) from DRS4 during a running measurement."
 docsPath: "/docs/qtpals"
 ---
 
@@ -36,4 +39,4 @@ git clone https://git.code.sf.net/p/qtpals/code qtpals
 
 The README in that tree states the license as the GNU GPL, version 3 only (GPL-3.0-only). The files page publishes a Windows x64 installer, including `QtPALS-2026.12.1-x64-setup.exe`.
 
-{{< todo >}}Add one sentence on what the `master`, `mqtt`, `quadro`, and `trojdetektor` branches contain. Put a screenshot in `content/en/projects/qtpals/` (png, jpg, or webp) and the placeholder frame will no longer be shown.{{< /todo >}}
+{{< todo >}}Add one sentence on what the `master`, `mqtt`, `quadro`, and `trojdetektor` branches contain.{{< /todo >}}

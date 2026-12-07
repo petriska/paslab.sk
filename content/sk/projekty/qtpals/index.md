@@ -21,6 +21,9 @@ branches:
 sourceLabel: SourceForge
 sourceURL: "https://sourceforge.net/projects/qtpals/"
 downloadURL: "https://sourceforge.net/projects/qtpals/files/"
+screenshot: "/images/qtpals/qtpals-main.png"
+screenshotAlt: "QtPALS – hlavné okno: spektrum dôb života pozitrónov (histogram T3, log. škála) z DRS4 počas prebiehajúceho merania."
+screenshotCaption: "QtPALS – hlavné okno: spektrum dôb života pozitrónov (histogram T3, log. škála) z DRS4 počas prebiehajúceho merania."
 docsPath: "/dokumentacia/qtpals"
 ---
 
@@ -36,4 +39,4 @@ git clone https://git.code.sf.net/p/qtpals/code qtpals
 
 README v tom strome uvádza licenciu GNU GPL, len verzia 3 (GPL-3.0-only). Na stránke súborov je inštalátor pre Windows x64, vrátane `QtPALS-2026.12.1-x64-setup.exe`.
 
-{{< todo >}}Jednou vetou doplňte obsah vetiev `master`, `mqtt`, `quadro` a `trojdetektor`. Snímku obrazovky vložte do adresára `content/sk/projekty/qtpals/` (png, jpg alebo webp) — zástupný rám sa potom prestane zobrazovať.{{< /todo >}}
+{{< todo >}}Jednou vetou doplňte obsah vetiev `master`, `mqtt`, `quadro` a `trojdetektor`.{{< /todo >}}

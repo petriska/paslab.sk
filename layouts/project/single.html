@@ -8,6 +8,16 @@
     <h1>{{ .Title }}</h1>
     {{- with .Params.summary }}<p class="lead">{{ . }}</p>{{ end }}
   </header>
+  {{- with .Params.screenshot }}
+  <div class="gallery">
+    <figure>
+      <a href="{{ . | relURL }}">
+        <img src="{{ . | relURL }}" alt="{{ $.Params.screenshotAlt }}">
+      </a>
+      {{- with $.Params.screenshotCaption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+  </div>
+  {{- end }}
   <div class="prose">{{ .Content }}</div>
 
   <dl class="specs">
@@ -58,6 +68,7 @@
   </dl>
 
   {{- $images := .Resources.ByType "image" -}}
+  {{- if not .Params.screenshot }}
   <div class="gallery">
     {{- if $images }}
       {{- range $images }}
@@ -72,6 +83,7 @@
       </figure>
     {{- end }}
   </div>
+  {{- end }}
 
   {{- with .Params.docsPath }}
     {{- with site.GetPage . }}

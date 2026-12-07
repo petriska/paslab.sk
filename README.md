@@ -150,14 +150,9 @@ Embed with the `youtube` shortcode. It uses a lite player: the page does not con
 
 ## Screenshots on a project page
 
-Put `png`, `jpg`, or `webp` files in the project bundle, next to `index.md`:
+The QtPALS main window is `static/images/qtpals/qtpals-main.png`. Both language versions of the project page point at that file with `screenshot`, `screenshotAlt`, and `screenshotCaption`. The picture is a link to the full-size PNG.
 
-```text
-content/sk/projekty/qtpals/okno.png
-content/en/projects/qtpals/window.png
-```
-
-If the bundle contains an image, it replaces the empty placeholder frame.
+A `png`, `jpg`, or `webp` file next to a project `index.md` still replaces the empty frame for that page. QtCDB2 and cdbtools use the empty frame.
 
 ## Theme
 
@@ -246,6 +241,7 @@ The name is a separate hostname, so it does not replace mail TXT records on `@`.
 - [ ] Say what the four git branches are for.
 - [ ] Set `params.contactEmail` in `hugo.toml` (the collaboration page then shows a `mailto` link).
 - [ ] Replace the About TODOs, including publications, only with text you write yourself.
-- [ ] Add real screenshots and YouTube ids.
+- [x] Add the QtPALS main-window screenshot.
+- [ ] Add YouTube ids, and screenshots for the other programs.
 - [ ] Edit the DRS4 / ADALM-Pluto draft and remove `draft: true` when it should be published.
 - [ ] Confirm `hassio.paslab.sk` and the MX records still resolve exactly as before the DNS edit.
