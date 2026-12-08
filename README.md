@@ -150,7 +150,7 @@ Embed with the `youtube` shortcode. It uses a lite player: the page does not con
 
 ## Screenshots on a project page
 
-The QtPALS main window is `static/images/qtpals/qtpals-main.png`. Both language versions of the project page point at that file with `screenshot`, `screenshotAlt`, and `screenshotCaption`. The picture is a link to the full-size PNG.
+The QtPALS screenshots are `static/images/qtpals/qtpals-main.png` and `static/images/qtpals/qtpals-scope.png`. Both language versions of the project page list them under `screenshots`, main window first. Each picture is a link to the full-size PNG. The Scope image is also on the QtPALS documentation overview, next to the note about a 2-, 3-, or 4-detector setup.
 
 A `png`, `jpg`, or `webp` file next to a project `index.md` still replaces the empty frame for that page. QtCDB2 and cdbtools use the empty frame.
 

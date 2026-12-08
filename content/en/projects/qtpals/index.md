@@ -21,9 +21,13 @@ branches:
 sourceLabel: SourceForge
 sourceURL: "https://sourceforge.net/projects/qtpals/"
 downloadURL: "https://sourceforge.net/projects/qtpals/files/"
-screenshot: "/images/qtpals/qtpals-main.png"
-screenshotAlt: "QtPALS main window: positron lifetime spectrum (T3 histogram, log scale) from DRS4 during a running measurement."
-screenshotCaption: "QtPALS main window: positron lifetime spectrum (T3 histogram, log scale) from DRS4 during a running measurement."
+screenshots:
+  - src: "/images/qtpals/qtpals-main.png"
+    alt: "QtPALS main window: positron lifetime spectrum (T3 histogram, log scale) from DRS4 during a running measurement."
+    caption: "QtPALS main window: positron lifetime spectrum (T3 histogram, log scale) from DRS4 during a running measurement."
+  - src: "/images/qtpals/qtpals-scope.png"
+    alt: "QtPALS Scope tab: signals from Hamamatsu photomultipliers in the three-detector setup (Ch1 start, Ch2 and Ch3 stops)."
+    caption: "QtPALS Scope tab: signals from Hamamatsu photomultipliers in the three-detector setup (Ch1 start, Ch2 and Ch3 stops)."
 docsPath: "/docs/qtpals"
 ---
 

@@ -21,9 +21,13 @@ branches:
 sourceLabel: SourceForge
 sourceURL: "https://sourceforge.net/projects/qtpals/"
 downloadURL: "https://sourceforge.net/projects/qtpals/files/"
-screenshot: "/images/qtpals/qtpals-main.png"
-screenshotAlt: "QtPALS – hlavné okno: spektrum dôb života pozitrónov (histogram T3, log. škála) z DRS4 počas prebiehajúceho merania."
-screenshotCaption: "QtPALS – hlavné okno: spektrum dôb života pozitrónov (histogram T3, log. škála) z DRS4 počas prebiehajúceho merania."
+screenshots:
+  - src: "/images/qtpals/qtpals-main.png"
+    alt: "QtPALS – hlavné okno: spektrum dôb života pozitrónov (histogram T3, log. škála) z DRS4 počas prebiehajúceho merania."
+    caption: "QtPALS – hlavné okno: spektrum dôb života pozitrónov (histogram T3, log. škála) z DRS4 počas prebiehajúceho merania."
+  - src: "/images/qtpals/qtpals-scope.png"
+    alt: "QtPALS – záložka Scope: priebehy signálov z fotonásobičov Hamamatsu v trojdetektorovej aparatúre (Ch1 štart, Ch2 a Ch3 stop)."
+    caption: "QtPALS – záložka Scope: priebehy signálov z fotonásobičov Hamamatsu v trojdetektorovej aparatúre (Ch1 štart, Ch2 a Ch3 stop)."
 docsPath: "/dokumentacia/qtpals"
 ---
 

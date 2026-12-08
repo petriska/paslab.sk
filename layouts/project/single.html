@@ -8,14 +8,22 @@
     <h1>{{ .Title }}</h1>
     {{- with .Params.summary }}<p class="lead">{{ . }}</p>{{ end }}
   </header>
-  {{- with .Params.screenshot }}
+  {{- $shots := .Params.screenshots -}}
+  {{- if not $shots }}
+    {{- with .Params.screenshot }}
+      {{- $shots = slice (dict "src" . "alt" $.Params.screenshotAlt "caption" $.Params.screenshotCaption) -}}
+    {{- end }}
+  {{- end }}
+  {{- with $shots }}
   <div class="gallery">
+    {{- range . }}
     <figure>
-      <a href="{{ . | relURL }}">
-        <img src="{{ . | relURL }}" alt="{{ $.Params.screenshotAlt }}">
+      <a href="{{ .src | relURL }}">
+        <img src="{{ .src | relURL }}" alt="{{ .alt }}">
       </a>
-      {{- with $.Params.screenshotCaption }}<figcaption>{{ . }}</figcaption>{{ end }}
+      {{- with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
     </figure>
+    {{- end }}
   </div>
   {{- end }}
   <div class="prose">{{ .Content }}</div>
@@ -68,7 +76,7 @@
   </dl>
 
   {{- $images := .Resources.ByType "image" -}}
-  {{- if not .Params.screenshot }}
+  {{- if and (not .Params.screenshot) (not .Params.screenshots) }}
   <div class="gallery">
     {{- if $images }}
       {{- range $images }}

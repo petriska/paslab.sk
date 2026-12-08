@@ -1,0 +1,8 @@
+<div class="gallery">
+  <figure>
+    <a href="{{ .Get "src" | relURL }}">
+      <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}">
+    </a>
+    <figcaption>{{ .Get "caption" | default (.Get "alt") }}</figcaption>
+  </figure>
+</div>
