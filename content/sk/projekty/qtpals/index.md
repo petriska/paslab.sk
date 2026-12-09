@@ -28,10 +28,13 @@ screenshots:
   - src: "/images/qtpals/qtpals-scope.png"
     alt: "QtPALS – záložka Scope: priebehy signálov z fotonásobičov Hamamatsu v trojdetektorovej aparatúre (Ch1 štart, Ch2 a Ch3 stop)."
     caption: "QtPALS – záložka Scope: priebehy signálov z fotonásobičov Hamamatsu v trojdetektorovej aparatúre (Ch1 štart, Ch2 a Ch3 stop)."
+  - src: "/images/qtpals/qtpals-s1-pulse-shape.png"
+    alt: "QtPALS – záložka S1: 2D histogram tvaru impulzov pre voliteľný filter tvaru impulzu (pulse shape filter)."
+    caption: "QtPALS – záložka S1: 2D histogram tvaru impulzov pre voliteľný filter tvaru impulzu (pulse shape filter)."
 docsPath: "/dokumentacia/qtpals"
 ---
 
-QtPALS je aplikácia v Qt na spektroskopiu doby života pozitrónov (PALS). Meria s evaluačnými doskami DRS4 vo verziách V3, V4 a V5. Súčasťou programu je časovanie CFD (constant fraction discriminator) a kalibrácia.
+QtPALS je aplikácia v Qt na spektroskopiu doby života pozitrónov (PALS). Meria s evaluačnými doskami DRS4 vo verziách V3, V4 a V5. Súčasťou programu je časovanie CFD (constant fraction discriminator) a kalibrácia. QtPALS ponúka voliteľný filter tvaru impulzu (pulse shape filter).
 
 Na SourceForge je projekt zhrnutý ako softvér v Qt na meranie doby života pozitrónov. Určuje čas medzi dvoma impulzmi na [evaluačnej doske DRS4](http://www.psi.ch/drs/evaluation-board). Časový rozdiel sa ukladá do histogramu a vyhodnocuje sa v iných programoch, napríklad LT alebo PALSFit. Popis uvádza zostavu s 2, 3 alebo 4 detektormi. Vstupy dosky sú: Ch1 — štartovací detektor 1274 keV, Ch2 — stop detektor 511 keV, Ch3 — druhý stop detektor 511 keV, Ch4 — vstup externého triggera. Po firmware FPGA externý trigger netreba.
 

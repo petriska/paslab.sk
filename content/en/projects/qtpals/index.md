@@ -28,10 +28,13 @@ screenshots:
   - src: "/images/qtpals/qtpals-scope.png"
     alt: "QtPALS Scope tab: signals from Hamamatsu photomultipliers in the three-detector setup (Ch1 start, Ch2 and Ch3 stops)."
     caption: "QtPALS Scope tab: signals from Hamamatsu photomultipliers in the three-detector setup (Ch1 start, Ch2 and Ch3 stops)."
+  - src: "/images/qtpals/qtpals-s1-pulse-shape.png"
+    alt: "QtPALS – S1 tab: 2D histogram of pulse shapes for the optional pulse shape filter."
+    caption: "QtPALS – S1 tab: 2D histogram of pulse shapes for the optional pulse shape filter."
 docsPath: "/docs/qtpals"
 ---
 
-QtPALS is a Qt application for positron annihilation lifetime spectroscopy (PALS). It uses DRS4 evaluation boards, versions V3, V4, and V5. The program includes CFD (constant fraction discriminator) timing and calibration.
+QtPALS is a Qt application for positron annihilation lifetime spectroscopy (PALS). It uses DRS4 evaluation boards, versions V3, V4, and V5. The program includes CFD (constant fraction discriminator) timing and calibration. QtPALS offers an optional pulse shape filter.
 
 On SourceForge the project summary is “Qt software for positron lifetime measurement.” It measures the time between two pulses on the [DRS4 evaluation board](http://www.psi.ch/drs/evaluation-board). The time difference is stored in a histogram and evaluated in other programs such as LT or PALSFit. The description names a 2-, 3-, or 4-detector PALS setup. The DRS4 inputs listed there are: Ch1 — start detector, 1274 keV; Ch2 — 511 keV stop detector 1; Ch3 — 511 keV stop detector 2; Ch4 — external trigger input. After the FPGA firmware, an external trigger is not required.
 
