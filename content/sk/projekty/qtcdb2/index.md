@@ -8,10 +8,17 @@ area: CDB
 sourceLabel: SourceForge
 sourceURL: "https://sourceforge.net/projects/qtcdb2/"
 downloadURL: "https://sourceforge.net/projects/qtcdb2/files/"
+screenshots:
+  - src: "/images/qtcdb2/qtcdb2-scope-trapezoid.png"
+    alt: "QtCDB2 – záložka Scope: impulzy z ľavého a pravého detektora po lichobežníkovom (trapezoidal) filtrovaní."
+    caption: "QtCDB2 – záložka Scope: impulzy z ľavého a pravého detektora po lichobežníkovom (trapezoidal) filtrovaní."
+  - src: "/images/qtcdb2/qtcdb2-1d-energy.png"
+    alt: "QtCDB2 – záložka 1D: energetické spektrá s energetickou kalibráciou."
+    caption: "QtCDB2 – záložka 1D: energetické spektrá s energetickou kalibráciou."
 docsPath: "/dokumentacia/qtcdb2"
 ---
 
-QtCDB2 je nanovo prepísaný softvér na meranie koincidenčného Dopplerovho rozšírenia anihilačnej čiary pozitrónov. Oproti staršiemu QtCDB táto verzia nepotrebuje reťaz externého triggera. Program je založený na knižniciach Qt a Qwt. Na spustenie bináriek je potrebný DAQ Adlink PCI-9820 alebo iný DAQ Adlink založený na wd-dask. Na správnu činnosť je potrebný zisk predzosilňovača HPGe 500 mV/MeV.
+QtCDB2 je nanovo prepísaný softvér na meranie koincidenčného Dopplerovho rozšírenia anihilačnej čiary pozitrónov. Oproti staršiemu QtCDB táto verzia nepotrebuje reťaz externého triggera. Program je založený na knižniciach Qt a Qwt. Na spustenie bináriek je potrebný DAQ Adlink PCI-9820 alebo iný DAQ Adlink založený na wd-dask. Na správnu činnosť je potrebný zisk predzosilňovača HPGe 500 mV/MeV. Program robí lichobežníkové (trapezoidal) filtrovanie impulzov a energetickú kalibráciu.
 
 SourceForge uvádza stav vývoja 4 – Beta, licenciu GNU GPL verzia 3.0 (GPLv3), rozhranie Qt a jazyk C++. Určené publikum je vzdelávanie a veda/výskum. Uvedené témy sú fyzika a vizualizácia dát. Kategória operačného systému je OS Independent. Uverejnené snímky majú popisy Main window, Input histograms a Calibration histograms.
 
